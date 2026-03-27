@@ -1,0 +1,529 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2026-03-27",
+    "description": "Open dataset of GCC cultural occasions with gift ideas and price ranges",
+    "description_ar": "بيانات مفتوحة لمناسبات الخليج العربي مع أفكار الهدايا والأسعار",
+    "license": "MIT",
+    "source": "https://github.com/dahabaaly/gcc-occasions-dataset",
+    "live_implementation": "https://gift-finder.ai",
+    "total_occasions": 8,
+    "currency": "SAR",
+    "regions": ["SA", "AE", "KW", "QA", "BH", "OM"]
+  },
+  "occasions": [
+    {
+      "id": "eid-al-fitr",
+      "name_ar": "عيد الفطر",
+      "name_en": "Eid Al Fitr",
+      "type": "religious",
+      "season": "end_of_ramadan",
+      "countries": ["SA", "AE", "KW", "QA", "BH", "OM"],
+      "description_ar": "أول أيام شهر شوال، يُحتفل به بعد انتهاء شهر رمضان المبارك",
+      "description_en": "The first day of Shawwal, celebrating the end of Ramadan",
+      "etiquette": {
+        "ar": [
+          "يُفضَّل تقديم الهدية خلال الأيام الثلاثة الأولى من العيد",
+          "هدايا العيد للأطفال أمر متوقع ومحبّب جداً (عيدية)",
+          "الألوان الزاهية والتغليف الفاخر مرحّب به",
+          "الحلوى والتمر هدايا تقليدية مقبولة لجميع الفئات",
+          "تجنب الهدايا ذات الطابع الشخصي جداً للمعارف"
+        ],
+        "en": [
+          "Gifts are best given within the first three days of Eid",
+          "Children's Eidiya (cash gifts) are expected and highly appreciated",
+          "Vibrant colors and luxurious wrapping are welcome",
+          "Sweets and dates are traditional gifts accepted by all",
+          "Avoid overly personal gifts for acquaintances"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "traditional_sweets",
+          "name_ar": "تشكيلة حلوى عيدية فاخرة",
+          "name_en": "Luxury Eid Sweets Box",
+          "price_range_sar": { "min": 80, "max": 350 },
+          "popularity": 5,
+          "suitable_for": ["family", "colleagues", "neighbors"],
+          "notes_ar": "كعك العيد والمعمول من أبرز الخيارات"
+        },
+        {
+          "category": "perfume",
+          "name_ar": "عطر عربي أصيل",
+          "name_en": "Authentic Arabic Perfume",
+          "price_range_sar": { "min": 150, "max": 1500 },
+          "popularity": 5,
+          "suitable_for": ["men", "women", "family"],
+          "notes_ar": "العود والبخور والمسك من أفضل الخيارات في الخليج"
+        },
+        {
+          "category": "fashion",
+          "name_ar": "كوبون تسوق أو ملابس عيد",
+          "name_en": "Shopping Voucher or Eid Outfit",
+          "price_range_sar": { "min": 200, "max": 800 },
+          "popularity": 4,
+          "suitable_for": ["women", "teens"],
+          "notes_ar": "الملابس الجديدة من تقاليد العيد الراسخة"
+        },
+        {
+          "category": "cash",
+          "name_ar": "عيدية (نقدية في مظروف)",
+          "name_en": "Eidiya (Cash Gift)",
+          "price_range_sar": { "min": 50, "max": 500 },
+          "popularity": 5,
+          "suitable_for": ["children", "young_adults"],
+          "notes_ar": "الأكثر انتشاراً للأطفال، يُقدَّم في مظاريف مزخرفة"
+        },
+        {
+          "category": "home",
+          "name_ar": "طقم عباءات أو مفارش فاخرة",
+          "name_en": "Luxury Home Textiles Set",
+          "price_range_sar": { "min": 300, "max": 1200 },
+          "popularity": 3,
+          "suitable_for": ["married_couples", "new_home"],
+          "notes_ar": "مناسب لأقارب العروسين والمتزوجين حديثاً"
+        }
+      ]
+    },
+    {
+      "id": "eid-al-adha",
+      "name_ar": "عيد الأضحى",
+      "name_en": "Eid Al Adha",
+      "type": "religious",
+      "season": "dhul_hijja",
+      "countries": ["SA", "AE", "KW", "QA", "BH", "OM"],
+      "description_ar": "العيد الكبير، يُحتفل به في العاشر من ذي الحجة ويرتبط بموسم الحج",
+      "description_en": "The major Islamic festival on the 10th of Dhul Hijja, coinciding with Hajj season",
+      "etiquette": {
+        "ar": [
+          "الهدايا مقبولة في أيام العيد الأربعة",
+          "اللحوم والأضاحي تُوزَّع على الفقراء والجيران — ليست هدايا",
+          "العطور والعباءات هدايا اجتماعية شائعة",
+          "زيارة الأقارب الكبار في السن أولوية"
+        ],
+        "en": [
+          "Gifts are accepted across the four days of Eid",
+          "Sacrificial meat is distributed to the poor and neighbors — not a gift item",
+          "Perfumes and abayas are common social gifts",
+          "Visiting elderly relatives takes priority"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "perfume",
+          "name_ar": "مجموعة عود وبخور فاخرة",
+          "name_en": "Premium Oud & Bakhoor Set",
+          "price_range_sar": { "min": 200, "max": 2000 },
+          "popularity": 5,
+          "suitable_for": ["men", "family", "host"],
+          "notes_ar": "البخور من أكثر الهدايا قيمةً في مجالس الخليج"
+        },
+        {
+          "category": "fashion",
+          "name_ar": "عباءة أو ثوب رجالي فاخر",
+          "name_en": "Luxury Abaya or Thobe",
+          "price_range_sar": { "min": 300, "max": 2500 },
+          "popularity": 4,
+          "suitable_for": ["men", "women"],
+          "notes_ar": "يُفضَّل معرفة المقاس مسبقاً"
+        },
+        {
+          "category": "gourmet",
+          "name_ar": "سلة هدايا فاخرة",
+          "name_en": "Luxury Gift Hamper",
+          "price_range_sar": { "min": 250, "max": 1000 },
+          "popularity": 4,
+          "suitable_for": ["colleagues", "clients", "family"],
+          "notes_ar": "تشمل تمراً وعسلاً وقهوة عربية ومكسرات"
+        }
+      ]
+    },
+    {
+      "id": "wedding",
+      "name_ar": "زواج",
+      "name_en": "Wedding",
+      "type": "social",
+      "season": "year_round",
+      "countries": ["SA", "AE", "KW", "QA", "BH", "OM"],
+      "description_ar": "حفل الزفاف — من أهم المناسبات الاجتماعية في الخليج",
+      "description_en": "Wedding ceremony — one of the most significant social occasions in the GCC",
+      "etiquette": {
+        "ar": [
+          "الهدية النقدية (المهر/الشبكة) مقبولة جداً وشائعة",
+          "الهدايا المنزلية مناسبة لمن يبدأ حياة جديدة",
+          "الذهب والمجوهرات من أفضل الهدايا للعرائس",
+          "احرص على إخبار المهنئين بقائمة الأمنيات (wish list) إن وُجدت",
+          "لا تقدم الهدايا المستعملة أبداً"
+        ],
+        "en": [
+          "Cash gifts are widely accepted and common",
+          "Home appliances/decor suit couples starting new life",
+          "Gold and jewelry are top gifts for the bride",
+          "A wish list (registry) helps guests choose appropriately",
+          "Never gift used items"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "jewelry",
+          "name_ar": "مجوهرات ذهبية",
+          "name_en": "Gold Jewelry",
+          "price_range_sar": { "min": 500, "max": 10000 },
+          "popularity": 5,
+          "suitable_for": ["bride"],
+          "notes_ar": "الأكثر شيوعاً والأعلى قيمة — يُفضَّل سؤال العروس عن تفضيلاتها"
+        },
+        {
+          "category": "home_appliances",
+          "name_ar": "أجهزة منزلية فاخرة",
+          "name_en": "Premium Home Appliances",
+          "price_range_sar": { "min": 800, "max": 5000 },
+          "popularity": 4,
+          "suitable_for": ["couple"],
+          "notes_ar": "Bosch وKitchenAid وDyson من الماركات المحبوبة"
+        },
+        {
+          "category": "cash",
+          "name_ar": "مبلغ نقدي في مظروف الزواج",
+          "name_en": "Cash Gift in Wedding Envelope",
+          "price_range_sar": { "min": 500, "max": 5000 },
+          "popularity": 5,
+          "suitable_for": ["couple"],
+          "notes_ar": "المبلغ يتفاوت حسب درجة القرابة والعلاقة"
+        },
+        {
+          "category": "perfume",
+          "name_ar": "طقم عطور فاخر للزوجين",
+          "name_en": "Luxury His & Hers Perfume Set",
+          "price_range_sar": { "min": 400, "max": 2000 },
+          "popularity": 4,
+          "suitable_for": ["couple"],
+          "notes_ar": "ماركات مثل Tom Ford وCreed وAzzaro مناسبة"
+        },
+        {
+          "category": "experience",
+          "name_ar": "باقة شهر عسل أو إقامة فندقية",
+          "name_en": "Honeymoon or Hotel Stay Package",
+          "price_range_sar": { "min": 1500, "max": 15000 },
+          "popularity": 3,
+          "suitable_for": ["couple"],
+          "notes_ar": "هدية مميزة من المقربين جداً"
+        }
+      ]
+    },
+    {
+      "id": "graduation",
+      "name_ar": "تخرج",
+      "name_en": "Graduation",
+      "type": "social",
+      "season": "may_july",
+      "countries": ["SA", "AE", "KW", "QA", "BH", "OM"],
+      "description_ar": "حفل التخرج من الجامعة أو المرحلة الثانوية",
+      "description_en": "University or high school graduation ceremony",
+      "etiquette": {
+        "ar": [
+          "الهدايا التي تُعين على المسيرة المهنية محبوبة جداً",
+          "ساعات اليد من أبرز الهدايا للمتخرجين الذكور",
+          "المجوهرات والإكسسوارات للمتخرجات الإناث",
+          "المبلغ النقدي مقبول لمن يبدأ مشواره المهني"
+        ],
+        "en": [
+          "Career-oriented gifts are highly appreciated",
+          "Wristwatches are top gifts for male graduates",
+          "Jewelry and accessories for female graduates",
+          "Cash is accepted for those starting their career"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "watch",
+          "name_ar": "ساعة يد فاخرة",
+          "name_en": "Luxury Wristwatch",
+          "price_range_sar": { "min": 500, "max": 8000 },
+          "popularity": 5,
+          "suitable_for": ["men"],
+          "notes_ar": "Tissot وOmega وTAG Heuer من الخيارات الشائعة"
+        },
+        {
+          "category": "tech",
+          "name_ar": "لابتوب أو iPad للعمل",
+          "name_en": "Laptop or iPad for Work",
+          "price_range_sar": { "min": 1500, "max": 6000 },
+          "popularity": 4,
+          "suitable_for": ["men", "women"],
+          "notes_ar": "مفيد لمن يبدأ العمل أو الدراسة العليا"
+        },
+        {
+          "category": "cash",
+          "name_ar": "مبلغ نقدي لدعم المستقبل",
+          "name_en": "Cash Gift for the Future",
+          "price_range_sar": { "min": 500, "max": 3000 },
+          "popularity": 4,
+          "suitable_for": ["men", "women"],
+          "notes_ar": "مناسب من الأقارب والأصدقاء المقربين"
+        },
+        {
+          "category": "course",
+          "name_ar": "اشتراك تطوير مهني أو كورس",
+          "name_en": "Professional Development Subscription",
+          "price_range_sar": { "min": 200, "max": 1500 },
+          "popularity": 3,
+          "suitable_for": ["men", "women"],
+          "notes_ar": "LinkedIn Premium أو كورسات Coursera/Udemy"
+        }
+      ]
+    },
+    {
+      "id": "new-baby",
+      "name_ar": "مولود جديد",
+      "name_en": "New Baby",
+      "type": "social",
+      "season": "year_round",
+      "countries": ["SA", "AE", "KW", "QA", "BH", "OM"],
+      "description_ar": "الاحتفال بقدوم المولود الجديد — من أسعد المناسبات في الثقافة الخليجية",
+      "description_en": "Celebrating the arrival of a newborn — one of the happiest occasions in Gulf culture",
+      "etiquette": {
+        "ar": [
+          "يُفضَّل الانتظار أسبوعاً بعد الولادة قبل الزيارة",
+          "الهدايا للأم بنفس أهمية هدايا المولود",
+          "تجنب الألوان القوية لملابس حديثي الولادة",
+          "للذكر: الأزرق والأبيض والرمادي من الألوان الشائعة",
+          "للأنثى: الوردي والأبيض والأصفر"
+        ],
+        "en": [
+          "Wait a week after birth before visiting",
+          "Gifts for the mother are as important as baby gifts",
+          "Avoid strong colors for newborn clothing",
+          "For boys: blue, white, gray are popular",
+          "For girls: pink, white, yellow"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "baby_care",
+          "name_ar": "مجموعة عناية بالمولود الفاخرة",
+          "name_en": "Luxury Baby Care Set",
+          "price_range_sar": { "min": 150, "max": 600 },
+          "popularity": 5,
+          "suitable_for": ["baby"],
+          "notes_ar": "Johnson's أو Mustela أو ماركات عضوية"
+        },
+        {
+          "category": "clothing",
+          "name_ar": "طقم ملابس أطفال فاخر",
+          "name_en": "Luxury Baby Clothing Set",
+          "price_range_sar": { "min": 200, "max": 800 },
+          "popularity": 5,
+          "suitable_for": ["baby"],
+          "notes_ar": "ماركات مثل Mamas & Papas وBonpoint محبوبة"
+        },
+        {
+          "category": "stroller",
+          "name_ar": "عربة أطفال فاخرة",
+          "name_en": "Premium Baby Stroller",
+          "price_range_sar": { "min": 800, "max": 4000 },
+          "popularity": 3,
+          "suitable_for": ["baby", "parents"],
+          "notes_ar": "Uppababy وBugaboo من الخيارات الراقية"
+        },
+        {
+          "category": "mom_care",
+          "name_ar": "سلة هدايا الأم بعد الولادة",
+          "name_en": "Postpartum Mom Care Hamper",
+          "price_range_sar": { "min": 200, "max": 700 },
+          "popularity": 4,
+          "suitable_for": ["mother"],
+          "notes_ar": "شوكولاتة، عطور خفيفة، منتجات عناية — تُقدَّر كثيراً"
+        }
+      ]
+    },
+    {
+      "id": "saudi-national-day",
+      "name_ar": "اليوم الوطني السعودي",
+      "name_en": "Saudi National Day",
+      "type": "national",
+      "season": "september_23",
+      "countries": ["SA"],
+      "description_ar": "ذكرى توحيد المملكة العربية السعودية في 23 سبتمبر من كل عام",
+      "description_en": "Anniversary of the unification of Saudi Arabia, celebrated every September 23rd",
+      "etiquette": {
+        "ar": [
+          "الهدايا بالألوان الوطنية (أخضر وأبيض) محبوبة",
+          "الهدايا ذات الطابع الوطني أو التراثي السعودي مميزة",
+          "مناسبة للهدايا الترويجية للشركات",
+          "الفعاليات العامة منتشرة — الخروج للاحتفالات شائع"
+        ],
+        "en": [
+          "Gifts in national colors (green and white) are appreciated",
+          "Saudi heritage-themed gifts stand out",
+          "Great occasion for corporate promotional gifts",
+          "Public events are popular — outings to celebrations are common"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "national_items",
+          "name_ar": "هدايا بالطابع الوطني السعودي",
+          "name_en": "Saudi National Themed Gifts",
+          "price_range_sar": { "min": 50, "max": 500 },
+          "popularity": 4,
+          "suitable_for": ["colleagues", "clients", "family"],
+          "notes_ar": "أكواب، فناجين، مفاتيح بالرمز الوطني والألوان الخضراء"
+        },
+        {
+          "category": "corporate",
+          "name_ar": "هدايا شركات وطنية",
+          "name_en": "Corporate National Day Gifts",
+          "price_range_sar": { "min": 100, "max": 1000 },
+          "popularity": 5,
+          "suitable_for": ["colleagues", "clients"],
+          "notes_ar": "مطبوعة بشعار الشركة والعلم السعودي"
+        },
+        {
+          "category": "food",
+          "name_ar": "صندوق تمر وقهوة سعودية",
+          "name_en": "Saudi Date & Coffee Gift Box",
+          "price_range_sar": { "min": 80, "max": 400 },
+          "popularity": 5,
+          "suitable_for": ["everyone"],
+          "notes_ar": "تمر الوطنية أو البرحي مع قهوة العلا أو عزيزة"
+        }
+      ]
+    },
+    {
+      "id": "mothers-day",
+      "name_ar": "عيد الأم",
+      "name_en": "Mother's Day",
+      "type": "social",
+      "season": "march_21",
+      "countries": ["SA", "AE", "KW", "QA", "BH", "OM"],
+      "description_ar": "يُحتفل به في 21 مارس في معظم دول الخليج",
+      "description_en": "Celebrated on March 21st across most GCC countries",
+      "etiquette": {
+        "ar": [
+          "الاهتمام الشخصي يفوق قيمة الهدية المادية",
+          "الهدايا التي تُخبر الأم بمشاعرك لها أثر بالغ",
+          "المجوهرات والعطور والعناية الشخصية من الخيارات الكلاسيكية",
+          "تجربة مشتركة (تناول العشاء معاً) قد تكون أجمل من أي هدية"
+        ],
+        "en": [
+          "Personal attention outweighs material value",
+          "Gifts that express your feelings have a deeper impact",
+          "Jewelry, perfumes, and personal care are classic choices",
+          "A shared experience (dinner together) may be better than any gift"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "jewelry",
+          "name_ar": "مجوهرات أنيقة",
+          "name_en": "Elegant Jewelry",
+          "price_range_sar": { "min": 300, "max": 5000 },
+          "popularity": 5,
+          "suitable_for": ["mothers"],
+          "notes_ar": "الذهب الأبيض والألماس والياقوت من الخيارات الراقية"
+        },
+        {
+          "category": "spa",
+          "name_ar": "باقة سبا وتدليك",
+          "name_en": "Spa & Massage Package",
+          "price_range_sar": { "min": 300, "max": 1500 },
+          "popularity": 4,
+          "suitable_for": ["mothers"],
+          "notes_ar": "Four Seasons وRitz-Carlton من أفضل الخيارات في الخليج"
+        },
+        {
+          "category": "flowers",
+          "name_ar": "باقة ورد فاخرة مع هدية",
+          "name_en": "Luxury Flower Bouquet with Gift",
+          "price_range_sar": { "min": 150, "max": 600 },
+          "popularity": 4,
+          "suitable_for": ["mothers"],
+          "notes_ar": "يُفضَّل الورد الأبيض والوردي — رمز النقاء والمحبة"
+        },
+        {
+          "category": "dining",
+          "name_ar": "عشاء عائلي في مطعم راقٍ",
+          "name_en": "Family Fine Dining Experience",
+          "price_range_sar": { "min": 400, "max": 2000 },
+          "popularity": 5,
+          "suitable_for": ["family", "mothers"],
+          "notes_ar": "تجربة مشتركة لا تُنسى — الأثر العاطفي أكبر من الهدية"
+        }
+      ]
+    },
+    {
+      "id": "ramadan",
+      "name_ar": "رمضان",
+      "name_en": "Ramadan",
+      "type": "religious",
+      "season": "ramadan_month",
+      "countries": ["SA", "AE", "KW", "QA", "BH", "OM"],
+      "description_ar": "الشهر الكريم — موسم تبادل الهدايا وزيارة الأهل والجيران",
+      "description_en": "The holy month — a major gifting and social visiting season across the GCC",
+      "etiquette": {
+        "ar": [
+          "الهدايا في بداية الشهر أو في العشر الأواخر",
+          "سلال الهدايا الرمضانية للجيران والمعارف تقليد راسخ",
+          "يُفضَّل تجنب الأطعمة غير الحلال أو الكحولية تماماً",
+          "الهدايا الدينية (مصحف، سجادة صلاة) محترمة ومقدّرة",
+          "الإفطار الجماعي من أجمل التقاليد الرمضانية"
+        ],
+        "en": [
+          "Gift early in the month or during the last ten days",
+          "Ramadan hampers for neighbors and acquaintances are a firm tradition",
+          "Avoid non-halal foods or anything alcohol-related",
+          "Religious gifts (Quran, prayer rug) are respected and appreciated",
+          "Sharing Iftar together is one of the finest Ramadan traditions"
+        ]
+      },
+      "gift_ideas": [
+        {
+          "category": "hamper",
+          "name_ar": "سلة رمضان الفاخرة",
+          "name_en": "Premium Ramadan Hamper",
+          "price_range_sar": { "min": 150, "max": 1000 },
+          "popularity": 5,
+          "suitable_for": ["family", "neighbors", "colleagues"],
+          "notes_ar": "تمر، عسل، مكسرات، قهوة، شوكولاتة — كلاسيكية وتحبّها الجميع"
+        },
+        {
+          "category": "dates",
+          "name_ar": "تشكيلة تمور فاخرة",
+          "name_en": "Premium Date Variety Box",
+          "price_range_sar": { "min": 80, "max": 500 },
+          "popularity": 5,
+          "suitable_for": ["everyone"],
+          "notes_ar": "تمر الخلاص والمجدول والصفوي من أرقى التمور السعودية"
+        },
+        {
+          "category": "religious",
+          "name_ar": "مصحف أو سجادة صلاة مميزة",
+          "name_en": "Premium Quran or Prayer Rug",
+          "price_range_sar": { "min": 100, "max": 800 },
+          "popularity": 4,
+          "suitable_for": ["family", "elders"],
+          "notes_ar": "مصاحف مذهّبة أو سجاجيد تركية أصيلة"
+        },
+        {
+          "category": "lantern",
+          "name_ar": "فانوس رمضاني ديكور",
+          "name_en": "Decorative Ramadan Lantern",
+          "price_range_sar": { "min": 50, "max": 300 },
+          "popularity": 4,
+          "suitable_for": ["family", "neighbors"],
+          "notes_ar": "فوانيس نحاسية أو زجاجية من الهدايا الرمضانية الدارجة"
+        },
+        {
+          "category": "perfume",
+          "name_ar": "عود وبخور رمضاني",
+          "name_en": "Ramadan Oud & Incense Set",
+          "price_range_sar": { "min": 200, "max": 1500 },
+          "popularity": 5,
+          "suitable_for": ["family", "men"],
+          "notes_ar": "مجالس رمضان لا تكتمل بدون البخور العربي الأصيل"
+        }
+      ]
+    }
+  ]
+}
